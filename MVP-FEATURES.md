@@ -39,30 +39,45 @@ Edit healthy recipes
 review all recipes user posted and others
 Delete users recipe 
 
+
 DIABETES TRACKER
+
+
 as a User I want to:
+
 
 Create a submission for glucose level before a meal 
 Review my submissions to get an understanding of users daily gluocse levels
 update submission with 3 month hba1c levels 
 delete submission 
 
+
 COMMENTS
+
+
 As a User I want to:
+
 
 Add a comment to a question in the forum
 Update a comment I added to a question
 delete my comment
 
+
 TAGS
+
+
 as a user I want to:
+
 
 Add a tag to a recipe 
 Delete tag from a recipe
 Update tag from a recipe 
 View all tags and access recipe from there 
 
+
+
 FAVORITES
+
 
 As a User I want to:
 
