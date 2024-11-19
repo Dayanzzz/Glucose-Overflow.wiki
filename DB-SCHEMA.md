@@ -2,11 +2,11 @@
 
 
 CRUD---
-Questions
-Comments
-Recipes
+Questions,
+Comments,
+Recipes,
 Diabetes Tracker
 
 partial CRUD---
-favorites
-tags 
+Favorites,
+Tags 
