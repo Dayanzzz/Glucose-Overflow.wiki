@@ -23,8 +23,11 @@ As a User I want to:
 
 
 Create a question that i have regarding diabetes/nutrition
+
 Only a signed in user can create a question
+
 User can edit question and delete question from overflow
+
 User can view all questions that have been posted 
 
 
@@ -35,8 +38,11 @@ as a User I want to:
 
 
 Create healthy recipes
+
 Edit healthy recipes 
+
 review all recipes user posted and others
+
 Delete users recipe 
 
 
@@ -47,8 +53,11 @@ as a User I want to:
 
 
 Create a submission for glucose level before a meal 
-Review my submissions to get an understanding of users daily gluocse levels
+
+Review my submissions to get an understanding of users daily glucose levels
+
 update submission with 3 month hba1c levels 
+
 delete submission 
 
 
@@ -59,9 +68,12 @@ As a User I want to:
 
 
 Add a comment to a question in the forum
+
 Update a comment I added to a question
+
 delete my comment
 
+View all comments 
 
 TAGS
 
