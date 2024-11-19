@@ -1,23 +1,38 @@
 Log in
+
+
 Sign In
+
+
 After becoming a user, I want to be able to sign in whenever I want with my credentials
 
 Sign Out
+
+
 When I'm done using the site, I want to log out
 
 Demo User
+
+
 If I want to try Glucose Overflow before registering an account, I want to explore its functionality as a demo user
 
 QUESTIONS
+
+
 As a User I want to:
+
 
 Create a question that i have regarding diabetes/nutrition
 Only a signed in user can create a question
 User can edit question and delete question from overflow
 User can view all questions that have been posted 
 
+
 RECIPES
+
+
 as a User I want to:
+
 
 Create healthy recipes
 Edit healthy recipes 
