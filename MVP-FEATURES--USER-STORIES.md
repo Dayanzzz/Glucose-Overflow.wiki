@@ -82,8 +82,11 @@ as a user I want to:
 
 
 Add a tag to a recipe 
+
 Delete tag from a recipe
+
 Update tag from a recipe 
+
 View all tags and access recipe from there 
 
 
@@ -94,6 +97,8 @@ FAVORITES
 As a User I want to:
 
 add favorite to a recipe in the forum
+
 remove from favorites
+
 review all favorites 
 
